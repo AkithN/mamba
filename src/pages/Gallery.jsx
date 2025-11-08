@@ -1,9 +1,18 @@
-import React from 'react'
+import React from "react";
+import Navbar from "../components/common/Navbar";
+import PagesHero from "../components/layout/PagesHero";
+
+import Footer from "../components/common/Footer";
 
 const Gallery = () => {
   return (
-    <div>Gallery</div>
-  )
-}
+    <div>
+      <Navbar />
+      <PagesHero />
 
-export default Gallery
+      <Footer />
+    </div>
+  );
+};
+
+export default Gallery;

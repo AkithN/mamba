@@ -1,9 +1,18 @@
-import React from 'react'
+import React from "react";
+import Navbar from "../components/common/Navbar";
+import PagesHero from "../components/layout/PagesHero";
+
+import Footer from "../components/common/Footer";
 
 const Dining = () => {
   return (
-    <div>Dining</div>
-  )
-}
+    <div>
+      <Navbar />
+      <PagesHero />
 
-export default Dining
+      <Footer />
+    </div>
+  );
+};
+
+export default Dining;

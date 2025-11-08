@@ -1,9 +1,18 @@
-import React from 'react'
+import React from "react";
+import Navbar from "../components/common/Navbar";
+import PagesHero from "../components/layout/PagesHero";
+
+import Footer from "../components/common/Footer";
 
 const ContactUs = () => {
   return (
-    <div>ContactUs</div>
-  )
-}
+    <div>
+      <Navbar />
+      <PagesHero />
 
-export default ContactUs
+      <Footer />
+    </div>
+  );
+};
+
+export default ContactUs;
